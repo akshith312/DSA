@@ -1,0 +1,1 @@
+<h2>first-bad-version Notes</h2><hr>[ Countdown 25m, actual time taken: 35m 17s ]
